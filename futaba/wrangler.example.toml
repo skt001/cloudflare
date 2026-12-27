@@ -1,0 +1,29 @@
+name = "futaba"
+main = "src/index.js"
+compatibility_date = "2026-12-26"
+
+[observability]
+enabled = true
+
+[observability.traces]
+enabled = true
+
+# Create with: wrangler d1 create futaba
+# then replace database_id with the issued one.
+[[d1_databases]]
+binding = "DB"
+database_name = "futaba"
+database_id = "<wrangler d1 list で確認した id>"
+
+[[durable_objects.bindings]]
+name = "BOARD_WRITER"
+class_name = "BoardWriter"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["BoardWriter"]
+
+# No secrets: this Worker has no management surface.
+
+[images]
+binding = "IMAGES"

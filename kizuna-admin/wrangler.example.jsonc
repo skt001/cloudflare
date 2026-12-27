@@ -1,0 +1,18 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"compatibility_date": "2026-12-26",
+	"main": "src/index.js",
+	"name": "kizuna-admin",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "kizuna",
+			"database_id": "<kizuna 本体と同じ database_id>"
+		},
+		{
+			"binding": "ADMIN_DB",
+			"database_name": "kizuna-admin-db",
+			"database_id": "<wrangler d1 list で確認した id>"
+		}
+	]
+}

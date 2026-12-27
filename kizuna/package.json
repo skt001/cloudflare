@@ -1,0 +1,17 @@
+{
+  "name": "kizuna",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@portable/charset": "^0.1.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
