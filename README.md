@@ -12,7 +12,8 @@ Cloudflare Workerで動く小さなサービス群です。各フォルダが1�
 | [2ch1thread](2ch1thread/) | 1スレッド限定掲示板（HTML・dat・JSON API） |
 | [2ch1thread-admin](2ch1thread-admin/) | 2ch1threadの管理画面 |
 | [counter](counter/) | リクエスト数を記録しASCIIアートで表示するカウンター |
-| [fakipedia](fakipedia/) | AIがその場で書く百科事典 |
+| [ai](ai/) | Workers AIをOpenAI Chat Completions風APIで呼ぶ中継Worker |
+| [fakipedia](fakipedia/) | AIがその場で書く百科事典（aiへのservice bindingが必要） |
 | [kizuna](kizuna/) | 絆板（2ch互換掲示板）のWorker移植 |
 | [kizuna-admin](kizuna-admin/) | kizunaの管理画面 |
 | [futaba](futaba/) | futaba.php（画像掲示板）のWorker移植 |
